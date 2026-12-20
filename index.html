@@ -4,163 +4,380 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#173b32">
-<title>Grand African Plate Hotel | Hospitality in Kenya</title>
-<meta name="description" content="Discover hospitality, dining, accommodation and memorable experiences at Grand African Plate Hotel.">
+<meta name="theme-color" content="#17251c">
+
+<title>Grand African Plate Hotel | Hospitality & Dining</title>
+
+<meta name="description" content="Experience warm African hospitality, delicious dining, comfortable accommodation and memorable events at Grand African Plate Hotel, Loitokitok, Kenya.">
+
 <style>
-:root {
-  --green:#173b32;
-  --gold:#c79b52;
-  --cream:#f7f4ed;
-  --dark:#242b27;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:var(--dark);line-height:1.7}
-header{background:var(--green);color:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.logo{font-size:19px;font-weight:bold;letter-spacing:1px}
-.logo span{color:var(--gold)}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:13px}
-nav a:hover{color:var(--gold)}
-.hero{min-height:520px;background:linear-gradient(#10231b88,#10231b99),url('https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white;padding:65px 8%}
-.hero-content{max-width:650px}
-.eyebrow{color:#f0c77e;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
-h1{font-size:clamp(38px,7vw,65px);line-height:1.1;margin:17px 0}
-.hero p{font-size:17px;max-width:550px}
-.btn{display:inline-block;background:var(--gold);color:#17241e;text-decoration:none;padding:13px 24px;margin-top:25px;font-weight:bold;border-radius:3px}
-section{padding:75px 7%}
-.section-heading{text-align:center;max-width:700px;margin:0 auto 38px}
-.section-heading h2{font-size:32px;color:var(--green);margin-bottom:10px}
-.section-heading p{color:#686e68}
-.intro{background:var(--cream);text-align:center}
-.intro-content{max-width:850px;margin:auto}
-.intro h2{font-size:32px;color:var(--green);margin-bottom:15px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
-.card{background:white;box-shadow:0 5px 22px #00000012;border-radius:5px;overflow:hidden}
-.card img{width:100%;height:210px;object-fit:cover;display:block}
-.card-content{padding:22px}
-.card h3{color:var(--green);margin-bottom:9px}
-.card p{font-size:14px;color:#626962}
-.menu-section{background:var(--cream)}
-.menu-list{max-width:750px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.menu-item{background:white;padding:20px;border-left:4px solid var(--gold)}
-.menu-item h3{color:var(--green);font-size:17px}
-.menu-item p{font-size:14px;color:#666}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.gallery img{width:100%;height:220px;object-fit:cover;border-radius:4px}
-.contact{background:var(--green);color:white;text-align:center}
-.contact h2{font-size:32px;margin-bottom:12px}
-.contact p{max-width:650px;margin:auto;color:#e2e8e2}
-.contact .btn{margin-top:25px}
-footer{background:#10251f;color:#dce3dc;text-align:center;padding:28px 6%;font-size:13px}
-footer span{color:var(--gold)}
-@media(max-width:600px){
- header{justify-content:center;text-align:center}
- nav{justify-content:center;gap:12px}
- .hero{min-height:470px}
- section{padding:55px 6%}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #252a25;
+  line-height: 1.6;
+  background: #fffdf8;
+}
+
+header {
+  background: #17251c;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  color: #e8bd71;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #e8bd71;
+}
+
+.hero {
+  min-height: 590px;
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("YOUR-IMAGE-FILENAME.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 50px 20px;
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d7a64e;
+  color: #17251c;
+  padding: 14px 27px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: #f0cc83;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  color: #253c2c;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #777;
+}
+
+.intro {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+.intro p {
+  font-size: 17px;
+}
+
+.features {
+  background: #f3efe5;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  padding: 30px 23px;
+  border-radius: 9px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.07);
+  text-align: center;
+}
+
+.card .symbol {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #253c2c;
+  margin-bottom: 12px;
+}
+
+.about {
+  background: white;
+}
+
+.highlight {
+  background: #253c2c;
+  color: white;
+  text-align: center;
+}
+
+.highlight h2 {
+  color: #e8bd71;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.contact {
+  background: #f3efe5;
+  text-align: center;
+}
+
+.contact p {
+  margin: 12px 0;
+}
+
+footer {
+  background: #17251c;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+}
+
+footer p {
+  margin: 5px;
+  font-size: 14px;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: 480px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">GRAND AFRICAN <span>PLATE</span></div>
+  <div class="logo">GRAND AFRICAN PLATE</div>
+
   <nav>
     <a href="#home">Home</a>
     <a href="#about">About</a>
-    <a href="#stay">Stay</a>
     <a href="#dining">Dining</a>
-    <a href="#gallery">Gallery</a>
+    <a href="#hospitality">Hospitality</a>
+    <a href="#events">Events</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main>
+
 <section class="hero" id="home">
   <div class="hero-content">
-    <div class="eyebrow">Welcome to Grand African Plate</div>
-    <h1>A Taste of Africa. A Touch of Excellence.</h1>
-    <p>Discover a welcoming hospitality experience, delicious dining and memorable moments in Kenya.</p>
-    <a class="btn" href="#contact">ENQUIRE WITH US</a>
+    <h1>Experience African Hospitality</h1>
+    <p>
+      Great food. Comfortable stays. Beautiful moments.
+      Welcome to Grand African Plate Hotel.
+    </p>
+    <a href="#contact" class="btn">Contact & Book Now</a>
+    <a href="#dining" class="btn">Explore Our Services</a>
   </div>
 </section>
 
-<section class="intro" id="about">
-  <div class="intro-content">
-    <h2>Welcome to Our World</h2>
-    <p>Grand African Plate Hotel is presented here through a fresh digital experience designed to showcase hospitality, dining and guest experiences. Explore the concept and discover what makes a memorable stay.</p>
+<section class="about" id="about">
+  <div class="section-title">
+    <h2>Welcome to Grand African Plate</h2>
+    <p>A place where hospitality meets unforgettable experiences.</p>
+  </div>
+
+  <div class="intro">
+    <p>
+      Discover a welcoming destination designed to bring people
+      together through delicious meals, warm hospitality and
+      memorable experiences. Whether you are visiting for dining,
+      relaxation, accommodation or an event, we look forward
+      to welcoming you.
+    </p>
   </div>
 </section>
 
-<section id="stay">
-  <div class="section-heading">
-    <h2>Comfort & Hospitality</h2>
-    <p>A welcoming place to relax, recharge and enjoy your visit.</p>
+<section class="features" id="dining">
+  <div class="section-title">
+    <h2>Dining & Restaurant</h2>
+    <p>Enjoy delicious meals in a welcoming atmosphere.</p>
   </div>
-  <div class="cards">
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80" alt="Comfortable hotel room">
-      <div class="card-content">
-        <h3>Accommodation</h3>
-        <p>Explore a comfortable accommodation experience designed with guest relaxation in mind.</p>
-      </div>
-    </article>
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Restaurant dining">
-      <div class="card-content">
-        <h3>Restaurant & Dining</h3>
-        <p>Discover a dining experience celebrating flavour, hospitality and good company.</p>
-      </div>
-    </article>
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="Event setup">
-      <div class="card-content">
-        <h3>Events & Gatherings</h3>
-        <p>Explore possibilities for celebrations, meetings and special occasions.</p>
-      </div>
-    </article>
+
+  <div class="grid">
+    <div class="card">
+      <div class="symbol">🍽️</div>
+      <h3>Restaurant</h3>
+      <p>Enjoy a memorable dining experience with delicious food and warm service.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🥘</div>
+      <h3>African Cuisine</h3>
+      <p>Enjoy a welcoming atmosphere for sharing great meals and good company.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">☕</div>
+      <h3>Refreshments</h3>
+      <p>Take a relaxing break and enjoy refreshments in a comfortable setting.</p>
+    </div>
   </div>
 </section>
 
-<section class="menu-section" id="dining">
-  <div class="section-heading">
-    <h2>A Celebration of Flavour</h2>
-    <p>Sample dining categories for this website demonstration. Actual menu items should be confirmed with the hotel.</p>
+<section id="hospitality">
+  <div class="section-title">
+    <h2>Hospitality & Relaxation</h2>
+    <p>Comfort and enjoyment come together.</p>
   </div>
-  <div class="menu-list">
-    <div class="menu-item"><h3>Kenyan Cuisine</h3><p>A showcase of traditional Kenyan food experiences.</p></div>
-    <div class="menu-item"><h3>African Flavours</h3><p>Explore the richness and diversity of African cuisine.</p></div>
-    <div class="menu-item"><h3>Breakfast</h3><p>Start the day with a satisfying breakfast experience.</p></div>
-    <div class="menu-item"><h3>Refreshments</h3><p>A selection of drinks and refreshments for guests.</p></div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="symbol">🛏️</div>
+      <h3>Accommodation</h3>
+      <p>Discover a comfortable place to relax and unwind.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🍹</div>
+      <h3>Bar & Entertainment</h3>
+      <p>Enjoy relaxing moments and social experiences.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🌿</div>
+      <h3>Relaxation</h3>
+      <p>Take time out and enjoy a welcoming environment.</p>
+    </div>
   </div>
 </section>
 
-<section id="gallery">
-  <div class="section-heading">
-    <h2>Explore the Experience</h2>
-    <p>A visual preview of hospitality, dining and relaxation.</p>
+<section class="features" id="events">
+  <div class="section-title">
+    <h2>Meetings & Special Events</h2>
+    <p>Make your important occasions memorable.</p>
   </div>
-  <div class="gallery">
-    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Hotel setting">
-    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=80" alt="Restaurant interior">
-    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Hospitality setting">
-    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80" alt="Dining area">
+
+  <div class="grid">
+    <div class="card">
+      <div class="symbol">🎉</div>
+      <h3>Celebrations</h3>
+      <p>A welcoming setting for special gatherings and celebrations.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🤝</div>
+      <h3>Conferences</h3>
+      <p>Enquire about hosting your business meetings and conferences.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎂</div>
+      <h3>Private Events</h3>
+      <p>Contact us to discuss your special event requirements.</p>
+    </div>
   </div>
+</section>
+
+<section class="highlight">
+  <h2>Your Experience Matters</h2>
+  <p>
+    Come for the food. Stay for the hospitality.
+    Leave with beautiful memories.
+  </p>
+  <a href="#contact" class="btn">Get in Touch</a>
 </section>
 
 <section class="contact" id="contact">
-  <h2>Plan Your Experience</h2>
-  <p>Interested in learning more about accommodation, dining or events? Contact the hotel through its verified official contact channels.</p>
-  <a class="btn" href="https://theafricanplatehotel.com/" target="_blank" rel="noopener">VISIT HOTEL WEBSITE</a>
+  <div class="section-title">
+    <h2>Contact Grand African Plate</h2>
+    <p>We would love to hear from you.</p>
+  </div>
+
+  <p><strong>Location:</strong> Loitokitok, Kajiado County, Kenya</p>
+  <p>For reservations, accommodation, events and enquiries, contact us.</p>
+
+  <a class="btn"
+     href="https://wa.me/254YOURNUMBER"
+     target="_blank">
+     Chat With Us on WhatsApp
+  </a>
 </section>
+
 </main>
 
 <footer>
-  <p>Website concept designed by <span>Jacob P</span></p>
-  <p>Independent demonstration only. Not an official hotel website.</p>
-  <p>Images are illustrative. Hotel information, services and photographs require management verification and approval.</p>
+  <p><strong>GRAND AFRICAN PLATE HOTEL</strong></p>
+  <p>Hospitality • Dining • Comfort • Experiences</p>
+  <p>Loitokitok, Kajiado County, Kenya</p>
+  <p>© 2026 Grand African Plate Hotel. All rights reserved.</p>
 </footer>
 
 </body>
