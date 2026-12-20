@@ -4,251 +4,128 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#123b2d">
-
+<meta name="theme-color" content="#123b2b">
+<meta name="description" content="Discover Grand African Plate Hotel in Loitokitok, Kenya. Enjoy accommodation, African cuisine, restaurant dining, bars and conference facilities.">
 <title>Grand African Plate Hotel | Loitokitok, Kenya</title>
-
-<meta name="description" content="Discover Grand African Plate Hotel in Loitokitok, Kenya. Explore hospitality, dining, accommodation, entertainment and events.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --green: #123b2d;
-  --deep: #09271e;
-  --gold: #c6a15b;
-  --cream: #f8f5ed;
-  --white: #ffffff;
-  --text: #26332d;
-  --muted: #69746d;
+  --green: #123b2b;
+  --green2: #1d563e;
+  --gold: #d9ad59;
+  --cream: #faf7ef;
+  --dark: #202820;
+  --white: #fff;
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
 body {
-  font-family: 'DM Sans', sans-serif;
-  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
   background: var(--cream);
   line-height: 1.7;
 }
-
-a {
-  text-decoration: none;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-.container {
-  width: min(1120px, 90%);
-  margin: auto;
-}
+a { text-decoration: none; color: inherit; }
+img { width: 100%; display: block; object-fit: cover; }
 
 header {
-  background: var(--deep);
+  background: var(--green);
   color: white;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  box-shadow: 0 3px 15px rgba(0,0,0,.15);
-}
-
-.navbar {
-  min-height: 82px;
+  padding: 15px 6%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 15px #0002;
 }
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.brand-mark {
-  width: 43px;
-  height: 43px;
-  border: 1px solid var(--gold);
+.logo {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: bold;
   color: var(--gold);
-  display: grid;
-  place-items: center;
-  font-family: 'Playfair Display', serif;
-  font-size: 23px;
+  line-height: 1.25;
 }
-
-.brand-name {
-  font-family: 'Playfair Display', serif;
-  font-size: 18px;
-  line-height: 1.2;
-  color: white;
-}
-
-.brand-name span {
+.logo small {
   display: block;
-  color: var(--gold);
-  font-family: 'DM Sans', sans-serif;
-  font-size: 9px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-top: 5px;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-}
-
-.nav-links a {
-  color: #f3f1e9;
-  font-size: 13px;
-  font-weight: 600;
-  transition: .3s;
-}
-
-.nav-links a:hover {
-  color: var(--gold);
-}
-
-.nav-book {
-  background: var(--gold);
-  color: var(--deep) !important;
-  padding: 11px 18px;
-}
-
-.menu-toggle {
-  display: none;
-  background: none;
-  border: 1px solid #668074;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
   color: white;
-  font-size: 25px;
-  padding: 3px 10px;
+  letter-spacing: 3px;
+  font-weight: normal;
+}
+nav { display: flex; gap: 22px; align-items: center; }
+nav a { font-size: 13px; font-weight: bold; }
+nav a:hover { color: var(--gold); }
+.menu-btn {
+  display: none;
+  border: 0;
+  background: none;
+  color: white;
+  font-size: 28px;
   cursor: pointer;
 }
 
 .hero {
-  min-height: 650px;
-  position: relative;
+  min-height: 620px;
   display: flex;
   align-items: center;
   background:
-    linear-gradient(90deg, rgba(5,24,17,.88), rgba(5,24,17,.52), rgba(5,24,17,.16)),
+    linear-gradient(90deg, rgba(0,0,0,.78), rgba(0,0,0,.18)),
     url("1797807412146.jpg") center/cover no-repeat;
   color: white;
+  padding: 80px 8%;
 }
-
-.hero-content {
-  max-width: 720px;
-  padding: 100px 0;
-}
-
+.hero-content { max-width: 680px; }
 .eyebrow {
   color: var(--gold);
-  text-transform: uppercase;
   letter-spacing: 4px;
-  font-size: 12px;
-  font-weight: 700;
-  margin-bottom: 22px;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
 }
-
 .hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(42px, 7vw, 76px);
-  line-height: 1.1;
-  font-weight: 600;
-  margin-bottom: 24px;
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 7vw, 72px);
+  line-height: 1.12;
+  margin: 18px 0;
 }
-
-.hero h1 span {
-  color: var(--gold);
-}
-
-.hero p {
-  font-size: 17px;
-  color: #eeeae0;
-  max-width: 570px;
-  margin-bottom: 34px;
-}
-
-.actions {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-
+.hero p { font-size: 18px; max-width: 570px; margin-bottom: 30px; }
 .btn {
   display: inline-block;
-  padding: 14px 25px;
-  font-weight: 700;
-  font-size: 13px;
-  transition: .3s;
-  border: 1px solid var(--gold);
-}
-
-.btn-gold {
   background: var(--gold);
-  color: var(--deep);
+  color: #18251b;
+  padding: 13px 25px;
+  border-radius: 3px;
+  font-weight: bold;
+  margin: 5px 8px 5px 0;
+  transition: .2s;
 }
-
+.btn:hover { background: white; transform: translateY(-2px); }
 .btn-outline {
+  border: 1px solid white;
   color: white;
+  background: transparent;
 }
 
-.btn:hover {
-  transform: translateY(-3px);
+section { padding: 85px 7%; }
+.section-heading { text-align: center; margin-bottom: 45px; }
+.section-heading span {
+  color: #a67b30;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: bold;
 }
-
-.intro-strip {
-  background: var(--gold);
-  padding: 23px 0;
-  text-align: center;
-  color: var(--deep);
-}
-
-.intro-strip p {
-  font-family: 'Playfair Display', serif;
-  font-size: 21px;
-}
-
-section {
-  padding: 90px 0;
-}
-
-.section-heading {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 48px;
-}
-
-.section-heading .eyebrow {
-  margin-bottom: 12px;
-}
-
 .section-heading h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(30px, 5vw, 45px);
-  line-height: 1.2;
+  font-family: Georgia, serif;
   color: var(--green);
-  margin-bottom: 16px;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 10px 0;
 }
-
-.section-heading p {
-  color: var(--muted);
-}
+.section-heading p { max-width: 650px; margin: auto; color: #666; }
 
 .about-grid {
   display: grid;
@@ -256,324 +133,152 @@ section {
   gap: 55px;
   align-items: center;
 }
-
-.about-photo {
-  min-height: 430px;
-  background:
-    linear-gradient(rgba(18,59,45,.08), rgba(18,59,45,.08)),
-    url("1797807412146.jpg") center/cover no-repeat;
-}
-
-.about-copy h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 39px;
-  line-height: 1.2;
+.about-grid img { height: 420px; border-radius: 5px; }
+.about-text h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
   color: var(--green);
-  margin-bottom: 22px;
+  line-height: 1.2;
+  margin: 12px 0 20px;
 }
+.about-text p { margin-bottom: 15px; color: #555; }
+.gold-line { width: 65px; height: 3px; background: var(--gold); margin: 15px 0; }
 
-.about-copy p {
-  color: var(--muted);
-  margin-bottom: 18px;
-}
-
-.small-label {
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-weight: 700;
-  font-size: 11px;
-  text-transform: uppercase;
-  margin-bottom: 12px;
-}
-
-.services {
-  background: #eee9dd;
-}
-
-.service-grid {
+.features {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
 }
-
-.service-card {
+.feature {
   background: white;
-  padding: 35px 27px;
-  border-bottom: 3px solid transparent;
-  transition: .3s;
+  padding: 30px 22px;
+  text-align: center;
+  border-bottom: 3px solid var(--gold);
+  box-shadow: 0 5px 20px #00000008;
 }
+.feature .symbol { font-size: 32px; }
+.feature h3 { color: var(--green); margin: 12px 0 8px; }
+.feature p { color: #666; font-size: 14px; }
 
-.service-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--gold);
-}
-
-.service-icon {
-  width: 53px;
-  height: 53px;
-  display: grid;
-  place-items: center;
-  background: var(--green);
-  color: var(--gold);
-  font-size: 23px;
-  margin-bottom: 22px;
-}
-
-.service-card h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 23px;
-  color: var(--green);
-  margin-bottom: 12px;
-}
-
-.service-card p {
-  color: var(--muted);
-  font-size: 14px;
-  margin-bottom: 18px;
-}
-
-.text-link {
-  color: #8d6b2f;
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.experience {
-  background: var(--green);
-  color: white;
-}
-
-.experience .section-heading h2 {
-  color: white;
-}
-
-.experience .section-heading p {
-  color: #d2ddd5;
-}
-
-.experience-grid {
+.gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 25px;
 }
-
-.experience-item {
-  border: 1px solid rgba(255,255,255,.18);
-  padding: 30px;
+.gallery-card {
+  background: white;
+  box-shadow: 0 5px 20px #0000000d;
+  overflow: hidden;
+  border-radius: 5px;
 }
-
-.experience-item h3 {
-  font-family: 'Playfair Display', serif;
-  color: var(--gold);
+.gallery-card img { height: 280px; transition: transform .4s; }
+.gallery-card:hover img { transform: scale(1.04); }
+.gallery-card div { padding: 23px; }
+.gallery-card h3 {
+  color: var(--green);
+  font-family: Georgia, serif;
   font-size: 25px;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
+.gallery-card p { color: #666; font-size: 14px; }
 
-.experience-item p {
-  color: #d5ded8;
-  font-size: 14px;
-}
+.restaurant-section { background: #f0eadc; }
+.room-section { background: white; }
+.bar-section { background: #f0eadc; }
 
-.events {
-  background: var(--cream);
-}
-
-.events-panel {
-  background: var(--deep);
-  padding: 55px;
+.conference {
+  background: var(--green);
   color: white;
+}
+.conference .section-heading h2 { color: white; }
+.conference .section-heading p { color: #e0e0e0; }
+.conference-grid {
   display: grid;
-  grid-template-columns: 1.3fr .7fr;
-  gap: 35px;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
   align-items: center;
 }
-
-.events-panel h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 36px;
-  line-height: 1.2;
-  margin-bottom: 18px;
-}
-
-.events-panel p {
-  color: #d3ddd6;
-  margin-bottom: 25px;
-}
-
-.events-note {
-  border-left: 2px solid var(--gold);
-  padding: 20px;
+.conference-grid img { height: 370px; border-radius: 5px; }
+.conference-grid h3 {
   color: var(--gold);
-  font-family: 'Playfair Display', serif;
-  font-size: 22px;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  margin-bottom: 15px;
 }
+.conference-grid p { margin-bottom: 15px; color: #eee; }
 
-.contact {
-  background: #eee9dd;
-}
-
+.contact-section { background: white; }
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 50px;
+  gap: 35px;
 }
-
-.contact h2 {
-  font-family: 'Playfair Display', serif;
-  color: var(--green);
-  font-size: 40px;
-  line-height: 1.2;
-  margin-bottom: 20px;
-}
-
-.contact p {
-  color: var(--muted);
-  margin-bottom: 22px;
-}
-
-.contact-details {
-  background: white;
+.contact-card {
+  background: var(--cream);
   padding: 30px;
+  border-left: 4px solid var(--gold);
 }
-
-.detail {
-  padding: 15px 0;
-  border-bottom: 1px solid #e8e5dd;
-}
-
-.detail:last-child {
-  border-bottom: 0;
-}
-
-.detail strong {
-  display: block;
+.contact-card h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
   color: var(--green);
-  margin-bottom: 4px;
+  margin-bottom: 18px;
 }
+.contact-item { margin: 13px 0; }
+.contact-item strong { color: var(--green); }
+.contact-item a { color: #926b29; overflow-wrap: anywhere; }
+.map-link { color: #926b29; font-weight: bold; }
 
-.detail span {
-  color: var(--muted);
-  font-size: 14px;
+.call-banner {
+  background: var(--green2);
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
 }
+.call-banner h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+.call-banner p { margin-bottom: 20px; }
 
 footer {
-  background: var(--deep);
-  color: white;
-  padding: 50px 0 20px;
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: 35px;
-  padding-bottom: 35px;
-}
-
-footer h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 23px;
-  color: var(--gold);
-  margin-bottom: 17px;
-}
-
-footer p, footer a {
-  color: #c6d0c9;
+  background: #0b261b;
+  color: #ddd;
+  text-align: center;
+  padding: 30px 15px;
   font-size: 13px;
 }
+footer strong { color: var(--gold); }
 
-footer a {
-  display: block;
-  margin-bottom: 9px;
-}
-
-footer a:hover {
-  color: var(--gold);
-}
-
-.footer-bottom {
-  border-top: 1px solid rgba(255,255,255,.14);
-  padding-top: 20px;
-  text-align: center;
-  color: #aebdb3;
-  font-size: 12px;
-}
-
-@media(max-width: 850px) {
-  .menu-toggle {
-    display: block;
-  }
-
-  .nav-links {
+@media(max-width: 800px) {
+  header { padding: 13px 5%; }
+  .menu-btn { display: block; }
+  nav {
     display: none;
     position: absolute;
-    top: 82px;
+    top: 100%;
     left: 0;
-    right: 0;
-    background: var(--deep);
-    padding: 20px 5%;
+    width: 100%;
+    background: var(--green);
     flex-direction: column;
-    align-items: flex-start;
+    padding: 20px;
     gap: 18px;
   }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .about-grid,
-  .contact-grid,
-  .events-panel {
+  nav.active { display: flex; }
+  .hero { min-height: 550px; padding: 65px 7%; }
+  .about-grid, .conference-grid, .contact-grid {
     grid-template-columns: 1fr;
   }
-
-  .service-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .about-photo {
-    min-height: 330px;
-  }
+  .features { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  section { padding: 65px 6%; }
 }
-
-@media(max-width: 560px) {
-  .hero {
-    min-height: 570px;
-  }
-
-  .hero-content {
-    padding: 75px 0;
-  }
-
-  .hero p {
-    font-size: 15px;
-  }
-
-  section {
-    padding: 65px 0;
-  }
-
-  .service-grid,
-  .experience-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .events-panel {
-    padding: 32px 25px;
-  }
-
-  .events-panel h2 {
-    font-size: 30px;
-  }
-
-  .about-copy h2,
-  .contact h2 {
-    font-size: 32px;
-  }
-
-  .intro-strip p {
-    font-size: 17px;
-  }
+@media(max-width: 480px) {
+  .features { grid-template-columns: 1fr; }
+  .hero { min-height: 500px; }
+  .gallery-card img { height: 230px; }
+  .about-grid img { height: 280px; }
 }
 </style>
 </head>
@@ -581,361 +286,245 @@ footer a:hover {
 <body>
 
 <header>
-  <div class="container navbar">
-
-    <a href="#home" class="brand">
-      <div class="brand-mark">G</div>
-      <div class="brand-name">
-        Grand African Plate
-        <span>Hotel · Loitokitok</span>
-      </div>
-    </a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Our Services</a>
-      <a href="#experience">Experience</a>
-      <a href="#events">Events</a>
-      <a href="#contact" class="nav-book">Contact Us</a>
-    </nav>
-
-  </div>
+  <a href="#home" class="logo">
+    GRAND AFRICAN PLATE
+    <small>HOTEL · LOITOKITOK</small>
+  </a>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+  <nav id="navigation">
+    <a href="#home" onclick="closeMenu()">HOME</a>
+    <a href="#about" onclick="closeMenu()">ABOUT</a>
+    <a href="#restaurant" onclick="closeMenu()">DINING</a>
+    <a href="#rooms" onclick="closeMenu()">ROOMS</a>
+    <a href="#conferences" onclick="closeMenu()">CONFERENCES</a>
+    <a href="#contact" onclick="closeMenu()">CONTACT</a>
+  </nav>
 </header>
 
 <main>
-
 <section class="hero" id="home">
-  <div class="container">
-    <div class="hero-content">
-      <div class="eyebrow">Welcome to Grand African Plate</div>
-
-      <h1>
-        Experience the
-        <span>Warmth</span> of
-        African Hospitality.
-      </h1>
-
-      <p>
-        Discover a welcoming hospitality experience in Loitokitok,
-        Kenya. Whether you are visiting, dining or planning a special
-        occasion, we invite you to experience our hospitality.
-      </p>
-
-      <div class="actions">
-        <a href="#services" class="btn btn-gold">Explore Our Services</a>
-        <a href="#contact" class="btn btn-outline">Make an Enquiry</a>
-      </div>
-    </div>
+  <div class="hero-content">
+    <div class="eyebrow">Welcome to Loitokitok</div>
+    <h1>Experience Comfort. Discover African Hospitality.</h1>
+    <p>Welcome to Grand African Plate Hotel — a place to relax, enjoy delicious meals, connect and create memorable experiences in Loitokitok, Kenya.</p>
+    <a class="btn" href="#contact">CONTACT THE HOTEL</a>
+    <a class="btn btn-outline" href="#restaurant">EXPLORE OUR HOTEL</a>
   </div>
 </section>
-
-<div class="intro-strip">
-  <div class="container">
-    <p>Where African hospitality meets a welcoming experience.</p>
-  </div>
-</div>
 
 <section id="about">
-  <div class="container about-grid">
-
-    <div class="about-photo"></div>
-
-    <div class="about-copy">
-      <div class="small-label">Our Story</div>
-
-      <h2>A Place to Feel Welcome.</h2>
-
-      <p>
-        Grand African Plate Hotel welcomes guests to discover
-        hospitality inspired by the warmth and character of Africa.
-      </p>
-
-      <p>
-        Located in Loitokitok, Kajiado County, our hotel brings
-        together hospitality, dining and spaces for different
-        occasions.
-      </p>
-
-      <p>
-        Whether you are planning a visit, looking for a place to dine
-        or making arrangements for an event, we look forward to
-        welcoming you.
-      </p>
-
-      <a href="#contact" class="btn btn-gold">Get in Touch</a>
-    </div>
-
-  </div>
-</section>
-
-<section class="services" id="services">
-  <div class="container">
-
-    <div class="section-heading">
-      <div class="eyebrow">Discover Our Hospitality</div>
-      <h2>Services Designed Around You</h2>
-      <p>
-        Explore the hospitality services and experiences available
-        at Grand African Plate Hotel.
-      </p>
-    </div>
-
-    <div class="service-grid">
-
-      <article class="service-card">
-        <div class="service-icon">♨</div>
-        <h3>Restaurant & Dining</h3>
-        <p>
-          Discover a welcoming dining experience. Contact us to
-          enquire about available meals and menu options.
-        </p>
-        <a href="#contact" class="text-link">Enquire About Dining →</a>
-      </article>
-
-      <article class="service-card">
-        <div class="service-icon">⌂</div>
-        <h3>Accommodation</h3>
-        <p>
-          Looking for a place to stay? Contact our team to enquire
-          about available accommodation and room arrangements.
-        </p>
-        <a href="#contact" class="text-link">Ask About Accommodation →</a>
-      </article>
-
-      <article class="service-card">
-        <div class="service-icon">✦</div>
-        <h3>Bar & Entertainment</h3>
-        <p>
-          Find out about the hotel's bar and entertainment
-          experience and what is available during your visit.
-        </p>
-        <a href="#contact" class="text-link">Make an Enquiry →</a>
-      </article>
-
-      <article class="service-card">
-        <div class="service-icon">♧</div>
-        <h3>African Hospitality</h3>
-        <p>
-          Experience a welcoming atmosphere inspired by African
-          hospitality and local character.
-        </p>
-        <a href="#contact" class="text-link">Discover More →</a>
-      </article>
-
-      <article class="service-card">
-        <div class="service-icon">▦</div>
-        <h3>Conferences & Meetings</h3>
-        <p>
-          Contact us to discuss meeting arrangements, conference
-          requirements and available facilities.
-        </p>
-        <a href="#events" class="text-link">Explore Event Enquiries →</a>
-      </article>
-
-      <article class="service-card">
-        <div class="service-icon">♡</div>
-        <h3>Special Occasions</h3>
-        <p>
-          Planning a celebration or private gathering? Speak to our
-          team about your event requirements.
-        </p>
-        <a href="#events" class="text-link">Plan Your Occasion →</a>
-      </article>
-
+  <div class="about-grid">
+    <img src="1797807412146.jpg" alt="Grand African Plate Hotel exterior">
+    <div class="about-text">
+      <div class="eyebrow">Our story</div>
+      <h2>A Place to Feel Welcome</h2>
+      <div class="gold-line"></div>
+      <p>Grand African Plate Hotel is located along the Emali–Loitokitok Road in Loitokitok, Kajiado County, Kenya.</p>
+      <p>We bring together accommodation, dining, relaxation and business meeting facilities in one welcoming destination.</p>
+      <p>Whether you are travelling, meeting colleagues, enjoying a meal or planning an event, discover the hospitality of Grand African Plate Hotel.</p>
+      <a href="#contact" class="btn">GET IN TOUCH</a>
     </div>
   </div>
 </section>
 
-<section class="experience" id="experience">
-  <div class="container">
-
-    <div class="section-heading">
-      <div class="eyebrow">The Grand African Plate Experience</div>
-      <h2>More Than Just a Visit</h2>
-      <p>
-        A welcoming destination for guests, diners and people
-        looking for a hospitality experience in Loitokitok.
-      </p>
+<section>
+  <div class="section-heading">
+    <span>What we offer</span>
+    <h2>Discover Our Facilities</h2>
+    <p>Different experiences, brought together under one roof.</p>
+  </div>
+  <div class="features">
+    <div class="feature">
+      <div class="symbol">🛏️</div>
+      <h3>Accommodation</h3>
+      <p>Comfortable standard and executive room options for your stay.</p>
     </div>
-
-    <div class="experience-grid">
-
-      <div class="experience-item">
-        <h3>Warm Hospitality</h3>
-        <p>
-          A welcoming approach that celebrates the spirit of
-          African hospitality.
-        </p>
-      </div>
-
-      <div class="experience-item">
-        <h3>Dining Experience</h3>
-        <p>
-          An opportunity to discover the hotel's dining options
-          and available refreshments.
-        </p>
-      </div>
-
-      <div class="experience-item">
-        <h3>Comfort & Convenience</h3>
-        <p>
-          Enquire about accommodation and hospitality services
-          for your visit.
-        </p>
-      </div>
-
-      <div class="experience-item">
-        <h3>Gatherings & Events</h3>
-        <p>
-          Discuss your requirements with the hotel team when
-          planning a meeting or special occasion.
-        </p>
-      </div>
-
+    <div class="feature">
+      <div class="symbol">🍽️</div>
+      <h3>Restaurant</h3>
+      <p>Enjoy African-inspired and international dining experiences.</p>
+    </div>
+    <div class="feature">
+      <div class="symbol">🥂</div>
+      <h3>Bars</h3>
+      <p>Relax and unwind in the hotel's main and VIP bar areas.</p>
+    </div>
+    <div class="feature">
+      <div class="symbol">🏢</div>
+      <h3>Conferences</h3>
+      <p>Facilities for meetings, conferences and business gatherings.</p>
+    </div>
+    <div class="feature">
+      <div class="symbol">🔥</div>
+      <h3>Nyama Choma</h3>
+      <p>Enjoy a taste of African food and nyama choma offerings.</p>
+    </div>
+    <div class="feature">
+      <div class="symbol">🌍</div>
+      <h3>Hospitality</h3>
+      <p>A welcoming destination for travellers, families and visitors.</p>
     </div>
   </div>
 </section>
 
-<section class="events" id="events">
-  <div class="container">
-
-    <div class="events-panel">
-
+<section class="restaurant-section" id="restaurant">
+  <div class="section-heading">
+    <span>Dining experience</span>
+    <h2>Restaurant & African Cuisine</h2>
+    <p>Discover dining that brings together African inspiration and international flavours.</p>
+  </div>
+  <div class="gallery-grid">
+    <article class="gallery-card">
+      <img src="https://africanspicesafaris.com/wp-content/uploads/2022/06/grand-african-plate-hotel-oloitoktok-kenya-restaurant.gif" alt="Grand African Plate Hotel restaurant interior" loading="lazy">
       <div>
-        <div class="eyebrow">Meetings · Celebrations · Gatherings</div>
-
-        <h2>Make Your Next Occasion Memorable.</h2>
-
-        <p>
-          Planning a meeting, conference, celebration or private
-          gathering? Get in touch with Grand African Plate Hotel
-          to discuss your requirements and available arrangements.
-        </p>
-
-        <a href="#contact" class="btn btn-gold">Discuss Your Event</a>
+        <h3>Our Restaurant</h3>
+        <p>A welcoming dining space for guests and visitors to enjoy a meal and spend quality time.</p>
       </div>
-
-      <div class="events-note">
-        Every great gathering begins with a conversation.
+    </article>
+    <article class="gallery-card">
+      <img src="https://africanspicesafaris.com/wp-content/uploads/2022/06/grand-african-plate-hotel-oloitoktok-kenya-african-food-platter-serves-2-guests.gif" alt="African food platter served at Grand African Plate Hotel" loading="lazy">
+      <div>
+        <h3>A Taste of Africa</h3>
+        <p>Explore African-inspired food and a variety of dining options at the hotel.</p>
       </div>
-
-    </div>
+    </article>
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="container contact-grid">
+<section class="room-section" id="rooms">
+  <div class="section-heading">
+    <span>Your comfort matters</span>
+    <h2>Accommodation</h2>
+    <p>A welcoming place to rest and recharge during your visit to Loitokitok.</p>
+  </div>
+  <div class="gallery-grid">
+    <article class="gallery-card">
+      <img src="https://africanspicesafaris.com/wp-content/uploads/2022/06/grand-african-plate-hotel-oloitoktok-kenya-rooms-have-a-bible.gif" alt="Guest room at Grand African Plate Hotel" loading="lazy">
+      <div>
+        <h3>Guest Rooms</h3>
+        <p>The hotel advertises standard and executive accommodation options for guests.</p>
+      </div>
+    </article>
+    <article class="gallery-card">
+      <img src="https://africanspicesafaris.com/wp-content/uploads/2022/06/grand-african-plate-hotel-oloitoktok-kenya-twin-room-stitting-area.gif" alt="Guest room sitting area" loading="lazy">
+      <div>
+        <h3>Relax and Unwind</h3>
+        <p>Enjoy a comfortable place to relax after a day of travelling, work or exploring.</p>
+      </div>
+    </article>
+  </div>
+  <p style="text-align:center;margin-top:25px;color:#666;">For room rates and availability, please contact the hotel directly.</p>
+</section>
 
+<section class="bar-section" id="bars">
+  <div class="section-heading">
+    <span>Relaxation</span>
+    <h2>Our Bars</h2>
+    <p>Make time to relax and enjoy the hotel's bar facilities.</p>
+  </div>
+  <div class="gallery-grid">
+    <article class="gallery-card">
+      <img src="https://africanspicesafaris.com/wp-content/uploads/2022/06/grand-african-plate-hotel-has-a-vip-bar-and-a-main-bar-a-perfect-place-to-relax-and-unwind.gif" alt="Bar facilities at Grand African Plate Hotel" loading="lazy">
+      <div>
+        <h3>Main & VIP Bar</h3>
+        <p>The hotel features a main bar and a VIP bar, offering spaces to relax and unwind.</p>
+      </div>
+    </article>
+    <article class="gallery-card">
+      <img src="https://africanspicesafaris.com/wp-content/uploads/2022/06/grand-african-plate-hotel-oloitoktok-kenya-restaurants-serves-different-meals-both-international-especially-and-african-inspired-meals-that-meets-guests-appetite.gif" alt="Hotel food and dining experience" loading="lazy">
+      <div>
+        <h3>Food & Hospitality</h3>
+        <p>Enjoy the hotel's combination of dining and hospitality experiences.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="conference" id="conferences">
+  <div class="section-heading">
+    <span>Business & events</span>
+    <h2>Conferences & Meetings</h2>
+    <p>Bring people together in a setting designed for meetings and gatherings.</p>
+  </div>
+  <div class="conference-grid">
+    <img src="https://africanspicesafaris.com/wp-content/uploads/2022/06/grand-african-plate-hotel-oloitoktok-kenya-conference-halls-can-host-a-maximum-of-150-200-guests.gif" alt="Conference hall at Grand African Plate Hotel" loading="lazy">
     <div>
-      <div class="eyebrow">Get in Touch</div>
-
-      <h2>We Look Forward to Welcoming You.</h2>
-
-      <p>
-        Have a question about dining, accommodation, events or
-        other hotel services? Contact Grand African Plate Hotel
-        to make an enquiry.
-      </p>
-
-      <p>
-        Our team can help you find out more about available
-        services and arrangements before your visit.
-      </p>
-
-      <a href="#contact-details" class="btn btn-gold">
-        View Contact Information
-      </a>
+      <h3>Make Your Meetings Matter</h3>
+      <p>Grand African Plate Hotel advertises two conference halls and a boardroom for business meetings, conferences and organised gatherings.</p>
+      <p>Contact the hotel to discuss your event, available facilities, arrangements and current rates.</p>
+      <a class="btn" href="#contact">ENQUIRE ABOUT EVENTS</a>
     </div>
-
-    <div class="contact-details" id="contact-details">
-
-      <div class="detail">
-        <strong>Hotel Name</strong>
-        <span>Grand African Plate Hotel</span>
-      </div>
-
-      <div class="detail">
-        <strong>Location</strong>
-        <span>Loitokitok, Kajiado County, Kenya</span>
-      </div>
-
-      <div class="detail">
-        <strong>Reservations & Enquiries</strong>
-        <span>Please contact the hotel directly for booking details.</span>
-      </div>
-
-      <div class="detail">
-        <strong>Business Hours</strong>
-        <span>Contact the hotel to confirm operating hours.</span>
-      </div>
-
-    </div>
-
   </div>
 </section>
 
+<section id="contact" class="contact-section">
+  <div class="section-heading">
+    <span>We would love to hear from you</span>
+    <h2>Contact Grand African Plate Hotel</h2>
+    <p>For accommodation, dining, conferences and general enquiries, reach out to our team.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Get in Touch</h3>
+      <div class="contact-item">
+        <strong>Main telephone</strong><br>
+        <a href="tel:+254115138834">+254 115 138834</a>
+      </div>
+      <div class="contact-item">
+        <strong>Additional contacts</strong><br>
+        <a href="tel:+254706863529">+254 706 863529</a><br>
+        <a href="tel:+254720062215">+254 720 062215</a><br>
+        <a href="tel:+254796462774">+254 796 462774</a>
+      </div>
+      <div class="contact-item">
+        <strong>Email</strong><br>
+        <a href="mailto:grandafricanplatehotel@gmail.com">grandafricanplatehotel@gmail.com</a>
+      </div>
+    </div>
+    <div class="contact-card">
+      <h3>Find Us</h3>
+      <div class="contact-item">
+        <strong>Location</strong><br>
+        Loitokitok, Kajiado County, Kenya.
+      </div>
+      <div class="contact-item">
+        <strong>Address information</strong><br>
+        Along Emali–Loitokitok Road.
+      </div>
+      <div class="contact-item">
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Grand+African+Plate+Hotel+Loitokitok+Kenya" target="_blank" rel="noopener">OPEN HOTEL LOCATION IN GOOGLE MAPS →</a>
+      </div>
+      <div class="contact-item">
+        <strong>Enquiries</strong><br>
+        Please call or email the hotel for current room availability, prices and event arrangements.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="call-banner">
+  <h2>Your Next Experience Starts Here</h2>
+  <p>Plan your visit to Grand African Plate Hotel, Loitokitok.</p>
+  <a href="tel:+254115138834" class="btn">CALL THE HOTEL</a>
+  <a href="mailto:grandafricanplatehotel@gmail.com" class="btn btn-outline">SEND AN EMAIL</a>
+</div>
 </main>
 
 <footer>
-  <div class="container">
-
-    <div class="footer-grid">
-
-      <div>
-        <h3>Grand African Plate Hotel</h3>
-        <p>
-          A welcoming hospitality destination in Loitokitok,
-          Kenya. Discover dining, accommodation and hospitality
-          experiences.
-        </p>
-      </div>
-
-      <div>
-        <h3>Explore</h3>
-        <a href="#home">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#services">Our Services</a>
-        <a href="#experience">Experience</a>
-        <a href="#events">Events</a>
-      </div>
-
-      <div>
-        <h3>Contact</h3>
-        <a href="#contact">Hotel Enquiries</a>
-        <a href="#contact">Accommodation</a>
-        <a href="#contact">Dining</a>
-        <a href="#contact">Events & Meetings</a>
-      </div>
-
-    </div>
-
-    <div class="footer-bottom">
-      © <span id="year"></span> Grand African Plate Hotel.
-      All Rights Reserved.
-    </div>
-
-  </div>
+  <p><strong>GRAND AFRICAN PLATE HOTEL</strong></p>
+  <p>Hospitality · Dining · Accommodation · Conferences</p>
+  <p>Loitokitok, Kajiado County, Kenya</p>
+  <p style="margin-top:15px;">© <span id="year"></span> Grand African Plate Hotel. All rights reserved.</p>
 </footer>
 
 <script>
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
-
-menuToggle.addEventListener("click", function() {
-  navLinks.classList.toggle("open");
-});
-
-document.querySelectorAll(".nav-links a").forEach(function(link) {
-  link.addEventListener("click", function() {
-    navLinks.classList.remove("open");
-  });
-});
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+function toggleMenu() {
+  document.getElementById("navigation").classList.toggle("active");
+}
+function closeMenu() {
+  document.getElementById("navigation").classList.remove("active");
+}
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
 </body>
